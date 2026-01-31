@@ -19,4 +19,4 @@ Se diseñó un Dashboard interactivo con una arquitectura de datos robusta y una
 
 ---
 ### 🛠️ Stack Tecnológico
-Excel Avanzado • Power Query (ETL) • Tablas Dinámicas (Pivot Tables) • Data Modeling • UI/UX Design for Data.
+• Excel Avanzado • Power Query (ETL) • Tablas Dinámicas (Pivot Tables) • Data Modeling • UI/UX Design for Data.
